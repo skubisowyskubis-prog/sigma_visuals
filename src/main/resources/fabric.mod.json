@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "visualsmenu",
+  "version": "2.0.0",
+  "name": "Visuals Menu",
+  "description": "Menu pod prawym Ctrl z efektami przy krytach.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.visualsmenu.VisualsMenuClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "visualsmenu.mixins.json"
+  ]
+}
